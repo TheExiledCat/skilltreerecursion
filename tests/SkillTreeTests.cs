@@ -122,4 +122,14 @@ public class SkillTreeTests
         Assert.Equal(180, damageVisitor.GetDamage(Meteor));
         Assert.Equal(322, damageVisitor.GetDamage(Pierce));
     }
+
+    [Fact]
+    public void TestPrint()
+    {
+        var root = BuildTree();
+        Assert.Equal(
+            "P\n  A: L2\n    A: C P\n      B: L130\n        A: P\n      A: L140\n",
+            root.Print(0)
+        );
+    }
 }
