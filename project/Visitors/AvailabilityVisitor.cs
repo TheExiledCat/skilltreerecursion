@@ -13,34 +13,19 @@ public class AvailabilityVisitor : ISkillTreeVisitor
         return false;
     }
 
-    // for all below visits, check if the skill is unlocked or not recursively
-    public void Visit(ActiveSkill skill, Player player)
-    {
-        //TODO
-    }
+    //TODO
+    // for all below visits, check if the skill is unlocked or not recursively, also check children
+    // use requirement.Accept() to call the recursions into the requirements
+    // this code will be the same for all the skills, try to focus on the requirements implementations underneath
+    public void Visit(ActiveSkill skill, Player player) { }
 
-    public void Visit(PassiveSkill skill, Player players)
-    {
-        //TODO
-    }
+    public void Visit(PassiveSkill skill, Player player) { }
 
-    public void Visit(BonusDamageSkill skill, Player player)
-    {
-        //TODO
-    }
+    public void Visit(BonusDamageSkill skill, Player player) { }
 
-    public void Visit(AllChildrenUnlockedRequirement requirement, Player player)
-    {
-        //TODO
-    }
+    public void Visit(AllChildrenUnlockedRequirement requirement, Player player) { }
 
-    public void Visit(ParentUnlockedRequirement requirement, Player player)
-    {
-        //TODO
-    }
+    public void Visit(ParentUnlockedRequirement requirement, Player player) { }
 
-    public void Visit(LevelRequirement requirement, Player player)
-    {
-        //TODO
-    }
+    public void Visit(LevelRequirement requirement, Player player) { }
 }

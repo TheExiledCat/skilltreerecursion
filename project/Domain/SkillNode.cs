@@ -35,7 +35,7 @@ public abstract class SkillNode
     // Passive Skill: P
     // BonusDamageSkill: B
 
-    // every nesting level should use 2 spaces
+    // every nesting level should use 2 spaces, note the space between the type and the requirements
     /*
         firstletterofnodetype: firstlettersofrequirements
           child (same as parent)
@@ -54,7 +54,33 @@ public abstract class SkillNode
     public virtual string Print(int level = 0)
     {
         //TODO
-        return "";
+        string text = "";
+        if (this.Requirements.Count > 0)
+        {
+            text = ": ";
+            PrintRequirements();
+        }
+        foreach (var child in this.Children)
+        {
+            text += child.Print(level + 1);
+        }
+        return text;
+    }
+
+    protected string PrintRequirements()
+    {
+        string text = "";
+        int i = 0;
+        foreach (var req in this.Requirements)
+        {
+            text += req.Print();
+            if (i < this.Requirements.Count)
+            {
+                text += " ";
+            }
+            i++;
+        }
+        return text;
     }
 
     public abstract void Accept(ISkillTreeVisitor visitor, Player player);

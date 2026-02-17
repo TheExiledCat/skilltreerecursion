@@ -17,8 +17,6 @@ public class ActiveSkill : SkillNode
     public override void Accept(ISkillTreeVisitor visitor, Player player)
     {
         visitor.Visit(this, player);
-
-        //TODO  Visit  each requirement, and any children nodes and make them accept the visitor
     }
 }
 
@@ -36,8 +34,6 @@ public class PassiveSkill : SkillNode
     public override void Accept(ISkillTreeVisitor visitor, Player player)
     {
         visitor.Visit(this, player);
-
-        //TODO  Visit  each requirement, and any children nodes and make them accept the visitor
     }
 }
 
@@ -51,7 +47,5 @@ public class BonusDamageSkill : SkillNode
     public override void Accept(ISkillTreeVisitor visitor, Player player)
     {
         visitor.Visit(this, player);
-
-        //TODO  Visit  each requirement, and any children nodes and make them accept the visitor
     }
 }
