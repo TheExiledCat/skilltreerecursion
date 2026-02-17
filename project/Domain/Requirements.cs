@@ -17,6 +17,12 @@ public class LevelRequirement : SkillRequirement
     {
         visitor.Visit(this, player);
     }
+
+    public override string Print()
+    {
+        //TODO
+        return "";
+    }
 }
 
 // the skills parent skill must be unlocked first
@@ -32,6 +38,13 @@ public class ParentUnlockedRequirement : SkillRequirement
     public override void Accept(ISkillTreeVisitor visitor, Player player)
     {
         visitor.Visit(this, player);
+    }
+
+    public override string Print()
+    {
+        //TODO
+
+        return "";
     }
 }
 
@@ -49,5 +62,12 @@ public class AllChildrenUnlockedRequirement : SkillRequirement
     public override void Accept(ISkillTreeVisitor visitor, Player player)
     {
         visitor.Visit(this, player);
+    }
+
+    public override string Print()
+    {
+        //TODO
+
+        return "";
     }
 }
