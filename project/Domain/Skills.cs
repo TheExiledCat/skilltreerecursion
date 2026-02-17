@@ -18,16 +18,7 @@ public class ActiveSkill : SkillNode
     {
         visitor.Visit(this, player);
 
-        // Visits  each requirement, and any children nodes
-
-        foreach (var req in this.Requirements)
-        {
-            req.Accept(visitor, player);
-        }
-        foreach (var child in this.Children)
-        {
-            child.Accept(visitor, player);
-        }
+        //TODO  Visit  each requirement, and any children nodes and make them accept the visitor
     }
 }
 
@@ -46,16 +37,7 @@ public class PassiveSkill : SkillNode
     {
         visitor.Visit(this, player);
 
-        // Visits  each requirement, and any children nodes
-
-        foreach (var req in this.Requirements)
-        {
-            req.Accept(visitor, player);
-        }
-        foreach (var child in this.Children)
-        {
-            child.Accept(visitor, player);
-        }
+        //TODO  Visit  each requirement, and any children nodes and make them accept the visitor
     }
 }
 
@@ -70,15 +52,6 @@ public class BonusDamageSkill : SkillNode
     {
         visitor.Visit(this, player);
 
-        // Visits  each requirement, and any children nodes
-
-        foreach (var req in this.Requirements)
-        {
-            req.Accept(visitor, player);
-        }
-        foreach (var child in this.Children)
-        {
-            child.Accept(visitor, player);
-        }
+        //TODO  Visit  each requirement, and any children nodes and make them accept the visitor
     }
 }
