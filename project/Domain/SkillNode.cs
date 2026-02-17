@@ -25,5 +25,35 @@ public abstract class SkillNode
         Children.Add(child);
     }
 
+    //this function should return a  node string recursively in the following format
+    // this is a recursive function without a visitor.
+    // you can use type checking (eg skill is ActiveSkill) to determine what to print or override the function in the implementation
+    // level requirement: L{level number} e.g. L10
+    // parent requirement: P
+    // child reqruirement: C
+    // Active skill: A
+    // Passive Skill: P
+    // BonusDamageSkill: B
+
+    // every nesting level should use 2 spaces
+    /*
+        firstletterofnodetype: firstlettersofrequirements
+          child (same as parent)
+          child (same as parent)
+            child(same as parent)
+          etc.
+        
+        example (active needs level 5, with 2 children , one passive thats needs parent, one bonus damage, that needs all childre, with a child who needs level 20)
+        A: L5
+          P: P
+          B: C
+            A: L20
+    */
+    public virtual string Print(int level = 0)
+    {
+        //TODO
+        return "";
+    }
+
     public abstract void Accept(ISkillTreeVisitor visitor, Player player);
 }
