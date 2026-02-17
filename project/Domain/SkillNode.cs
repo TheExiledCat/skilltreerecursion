@@ -48,6 +48,8 @@ public abstract class SkillNode
           P: P
           B: C
             A: L20
+
+        only print the : if the skill has requirements
     */
     public virtual string Print(int level = 0)
     {
