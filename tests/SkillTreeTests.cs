@@ -128,6 +128,6 @@ public class SkillTreeTests
     {
         var root = BuildTree();
 
-        Assert.Equal("P [A L2 [A C P [B L130 [A P], A L140]]]", root.Print(0));
+        Assert.Equal("P [A L2 [A C P [B L130 [A P], A L140]]]", root.Print());
     }
 }
